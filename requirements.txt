@@ -1,0 +1,2 @@
+Pillow>=10.0,<14
+websockets>=13.1,<16
